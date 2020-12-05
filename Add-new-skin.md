@@ -1,5 +1,5 @@
 # Добавление своего скина.
-Собственно как добавить свой скин?
+Требования: настроенный [OLA - Open Limit Adjuster](https://www.mixmods.com.br/2014/09/iiivcsa-open-limit-adjuster.html) или [fastman92 limit adjuster](https://www.mixmods.com.br/2015/09/fastman92-limit-adjuster.html)
 1. Скачиваете скин нужный вам скин, и помещаете его в новую папку modloader.
 2. Переименовываете его как вам нравится(главное чтобы название не было занято игрой).
 3. Затем открываете SAMP.ide `(можно любой другой .ide с категорией peds или создайте эту категорию, например, в multiobj.ide)`
